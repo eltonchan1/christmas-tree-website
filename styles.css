@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Short+Stack&family=Sniglet:wght@400;800&display=swap');
+
+body {
+    background: #292946;
+    font-family: 'Short Stack', cursive;
+    font-size: 30px;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+}
+
+button {
+    background: #1b1b29;
+    color: #fff;
+    border: none;
+    font-family: 'Short Stack', cursive;
+    font-size: 30px;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
