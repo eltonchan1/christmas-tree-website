@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Short+Stack&family=Sniglet:wght@400;800&display=swap');
 
+html,
+body {
+    min-height: 100dvh;
+    margin: 0;
+    overflow: hidden;
+}
+
 body {
     background: #292946;
     font-family: 'Short Stack', cursive;
@@ -7,6 +14,12 @@ body {
     text-align: center;
     justify-content: center;
     color: #fff;
+    background-image: url("bg.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-size: clamp(18px, 3vh, 30px);
 }
 
 button {
@@ -57,4 +70,75 @@ button {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 600px;
+    gap: 10px;
+}
+
+#form > h2 {
+    margin: 0;
+}
+
+#form > p {
+    margin: 5px;
+}
+
+.note {
+    font-size: 14px;
+    padding: 10px 0 10px 0;
+}
+
+#form > input,
+#form > textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#picker {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+#form button,
+#readBox button {
+    align-self: center;
+}
+
+#writeBox, 
+#readBox {
+    border: none;
+    border-radius: 15px;
 }
